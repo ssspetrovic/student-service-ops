@@ -39,7 +39,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: frontend
-          image: harbor.student-service.internal/student-service/frontend:02c0931b010f14f2f082142e99449cee63e9c3f9
+          image: harbor.student-service.internal/student-service/frontend:651a0a19400c5ed0341282e67adeae5ec5ad11bc
           ports:
             - name: http
               containerPort: 8080
