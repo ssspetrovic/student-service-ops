@@ -42,7 +42,7 @@ function StudentProfilePage() {
             <dd className="col-sm-8">
               {profile.first_name} {profile.last_name}
             </dd>
-            <dt className="col-sm-4">Email</dt>
+            <dt className="col-sm-4">EMAIL</dt>
             <dd className="col-sm-8">{profile.email}</dd>
             <dt className="col-sm-4">Index number</dt>
             <dd className="col-sm-8">{profile.index_no}</dd>
